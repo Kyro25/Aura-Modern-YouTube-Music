@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="shell">
+    <header class="header">
+      <div class="brand">
+        <span class="dot"></span>
+        <span class="title">Aura</span>
+      </div>
+      <span class="version">v1.0</span>
+    </header>
+
+    <section class="card">
+      <label class="row" for="toggle-ambient">
+        <div class="label-group">
+          <span class="label-title">Ambient Artwork</span>
+          <span class="label-sub">Blurred album art backdrop</span>
+        </div>
+        <input type="checkbox" id="toggle-ambient" class="switch" checked />
+      </label>
+
+      <div class="divider"></div>
+
+      <div class="control">
+        <div class="control-head">
+          <span>Glass Blur</span>
+          <span id="blur-val" class="val">32px</span>
+        </div>
+        <input type="range" id="blur-slider" class="slider" min="8" max="60" value="32" />
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="control">
+        <div class="control-head">
+          <span>Accent Color</span>
+          <span id="accent-hex" class="val">#fa2d48</span>
+        </div>
+        <div class="swatches" id="accent-swatches">
+          <button type="button" class="swatch" data-color="#fa2d48" style="background:#fa2d48" aria-label="Crimson"></button>
+          <button type="button" class="swatch" data-color="#a855f7" style="background:#a855f7" aria-label="Violet"></button>
+          <button type="button" class="swatch" data-color="#3b82f6" style="background:#3b82f6" aria-label="Blue"></button>
+          <button type="button" class="swatch" data-color="#10b981" style="background:#10b981" aria-label="Emerald"></button>
+          <button type="button" class="swatch" data-color="#f59e0b" style="background:#f59e0b" aria-label="Amber"></button>
+          <button type="button" class="swatch" data-color="#ec4899" style="background:#ec4899" aria-label="Pink"></button>
+        </div>
+        <input type="range" id="hue-slider" class="hue-slider" min="0" max="360" value="352" aria-label="Custom Hue" />
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="control">
+        <div class="control-head">
+          <span>Lyrics Size</span>
+          <span id="lyrics-size-val" class="val">22px</span>
+        </div>
+        <input type="range" id="lyrics-size-slider" class="slider" min="14" max="40" value="22" />
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button type="button" id="reset-btn" class="reset-btn">Reset Defaults</button>
+      <span class="credit">by Kyro25</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
